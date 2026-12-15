@@ -39,15 +39,6 @@ source("Final_Wine_Quality_Analysis.R")
 
 The main script runs the four numbered scripts in order. It reads data/winequality-red.csv and regenerates data/wine_clean.csv, the tables in results/, figures in visualizations/ and the fitted tree in models/. Running it overwrites the included outputs from the original analysis.
 
-## Team contributions
-
-| Contributor | Work |
-|---|---|
-| Alvirah | Preprocessing, descriptive statistics and visualisations |
-| Samanvitha | Quality distribution |
-| Lasya | Correlation analysis and decision tree |
-| Navadeep | Model evaluation and feature importance |
-
 ## Data
 
 P. Cortez, A. Cerdeira, F. Almeida, T. Matos and J. Reis (2009). [Wine Quality](https://doi.org/10.24432/C56S3T), UCI Machine Learning Repository, red wine subset. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The processed CSV adds a binary quality category and uses comma separators.
